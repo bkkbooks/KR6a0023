@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6a0023/t/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 大樓炭經
+  edition:
+    short: t
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T01/T01n0023.xml
+    old_id: T01n0023
+hash: sha256:047b81603daccb6e0fbf9a3d3e2c3d426ccee847f874ff07a3a95f76c731077d

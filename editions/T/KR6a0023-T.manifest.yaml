@@ -1,0 +1,228 @@
+canonical_identifier: bkk:krp/KR6a0023/T/v1
+canonical_location: https://kanripo.org/bkk/KR6a0023/T/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 大樓炭經
+  identifiers:
+    krp: KR6a0023
+    cbeta: T01n0023
+    cbeta_old_id: T01n0023
+    authorityid: CA0002123
+    json_key: T0023
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T01/T01n0023.xml
+    old_id: T01n0023
+  edition:
+    short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6a0023_000-T.yaml, hash: 'sha256:047b81603daccb6e0fbf9a3d3e2c3d426ccee847f874ff07a3a95f76c731077d'}
+  - {seq: 1, filename: KR6a0023_001-T.yaml, hash: 'sha256:392f0783018b154556df2917d42da813b0b32203468dcf42793366b4b805c944'}
+  - {seq: 2, filename: KR6a0023_002-T.yaml, hash: 'sha256:a08dac88b353459c5731b91fa9784b999ab52679a6e045e26618d39367694ae8'}
+  - {seq: 3, filename: KR6a0023_003-T.yaml, hash: 'sha256:76209e1912c645adf6b188d79b16738bcf2da3006f6fd04b6f600f0218cd7e7b'}
+  - {seq: 4, filename: KR6a0023_004-T.yaml, hash: 'sha256:23d5b71adb3c496eb7ac7c757d9adf9bf87568e5a7dc26446f400623241b959c'}
+  - {seq: 5, filename: KR6a0023_005-T.yaml, hash: 'sha256:5a9dfba570f195ca4ffd62c3be287f5f262285182958a350b4261ce3d61a0b68'}
+  - {seq: 6, filename: KR6a0023_006-T.yaml, hash: 'sha256:d758acf21c8da8ac4bfc8a1d37d097355277285a9f39ab02778ef6e6e03f6a3e'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6a0023_000-T.markers.yaml, hash: 'sha256:1cd7c7c1ffdb5f3dc85bac17791edd5a098b932ee977c8a92d6f0c60ad336094'}
+  - {seq: 1, role: markers, filename: assets/KR6a0023_001-T.markers.yaml, hash: 'sha256:296112c6239e592e4c42b27998b25dce7beb80a5e5e3995fd2e13b0139e1397e'}
+  - {seq: 2, role: markers, filename: assets/KR6a0023_002-T.markers.yaml, hash: 'sha256:9a588d00b3243b371597d6ed1126d4ccd8540693436c0033ccecc7b4a56cf7b2'}
+  - {seq: 3, role: markers, filename: assets/KR6a0023_003-T.markers.yaml, hash: 'sha256:65ebf1e0a0acbe2baa5147b12f56f00c27ce9ae55167b188113125ea537bab93'}
+  - {seq: 4, role: markers, filename: assets/KR6a0023_004-T.markers.yaml, hash: 'sha256:5022869c4d9b0e18809c997125b8328eaa3692179d182b23829f995c6ad5aff3'}
+  - {seq: 5, role: markers, filename: assets/KR6a0023_005-T.markers.yaml, hash: 'sha256:f8a3e21640af578b1b3a3e0a3bd80721e85e2b4dfed24d95d71696407bd7139c'}
+  - {seq: 6, role: markers, filename: assets/KR6a0023_006-T.markers.yaml, hash: 'sha256:c7fd5a44a4d63e3ca7d3167aca698666501e946263d362a7562e7b624a453312'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6a0023_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 7354
+  label: 大樓炭經卷第一
+  type: juan
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6a0023_T_001-mulu-1
+    span:
+    - body
+    - 10
+    - 10
+  label: 1 閻浮利品
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6a0023_T_001-mulu-2
+    span:
+    - body
+    - 3974
+    - 3974
+  label: 2 鬱單曰品
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6a0023_T_001-mulu-3
+    span:
+    - body
+    - 5471
+    - 5471
+  label: 3 轉輪王品
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6a0023_T_002-juan-start
+    span:
+    - body
+    - 0
+    - 8016
+  label: 大樓炭經卷第二
+  type: juan
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6a0023_T_002-mulu-1
+    span:
+    - body
+    - 1464
+    - 1464
+  label: 4 泥犁品
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6a0023_T_002-mulu-2
+    span:
+    - body
+    - 7016
+    - 7016
+  label: 5 阿須倫品
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6a0023_T_003-juan-start
+    span:
+    - body
+    - 0
+    - 8566
+  label: 大樓炭經卷第三
+  type: juan
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6a0023_T_003-mulu-1
+    span:
+    - body
+    - 10
+    - 10
+  label: 6 龍鳥品
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6a0023_T_003-mulu-2
+    span:
+    - body
+    - 2661
+    - 2661
+  label: 7 高善士品
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6a0023_T_003-mulu-3
+    span:
+    - body
+    - 7457
+    - 7457
+  label: 8 四天王品
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6a0023_T_004-juan-start
+    span:
+    - body
+    - 0
+    - 8582
+  label: 大樓炭經卷第四
+  type: juan
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6a0023_T_004-mulu-1
+    span:
+    - body
+    - 10
+    - 10
+  label: 9 忉利天品
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6a0023_T_005-juan-start
+    span:
+    - body
+    - 0
+    - 6899
+  label: 大樓炭經卷第五
+  type: juan
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6a0023_T_005-mulu-1
+    span:
+    - body
+    - 10
+    - 10
+  label: 10 戰鬥品
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6a0023_T_005-mulu-2
+    span:
+    - body
+    - 2567
+    - 2567
+  label: 11 三小劫品
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6a0023_T_005-mulu-3
+    span:
+    - body
+    - 3400
+    - 3400
+  label: 12 災變品
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6a0023_T_006-juan-start
+    span:
+    - body
+    - 0
+    - 6818
+  label: 大樓炭經卷第六
+  type: juan
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6a0023_T_006-mulu-1
+    span:
+    - body
+    - 10
+    - 10
+  label: 13 天地成品
+  type: mulu
+  level: 1
+hash: sha256:d125d954e688a59977fb3e936cb7b84dc6c790de0d1cabe527e477a9855f863b
