@@ -37,19 +37,20 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6a0023_000.yaml, hash: 'sha256:047b81603daccb6e0fbf9a3d3e2c3d426ccee847f874ff07a3a95f76c731077d'}
-  - {seq: 1, filename: KR6a0023_001.yaml, hash: 'sha256:e7197c7a65ad587a7987265ab07882fefaafe8d04a8c5ac506c2bcfb89979e25'}
-  - {seq: 2, filename: KR6a0023_002.yaml, hash: 'sha256:9865f82fd9dd96dc9993f6b03aa11fd55fa03f6daadc8285f6fe48a8ab7fc7b1'}
-  - {seq: 3, filename: KR6a0023_003.yaml, hash: 'sha256:2db3e2a20bdd5d1c73c4a385d11d7b84a827e7a9748784ce85c1ea56ae3baaac'}
-  - {seq: 4, filename: KR6a0023_004.yaml, hash: 'sha256:e9380817d22d44519a308a0b914c02e0b1f4dd6eb2ace5afb8cdf1490bf64556'}
-  - {seq: 5, filename: KR6a0023_005.yaml, hash: 'sha256:82bceb032a83676ce74df62a5e5586bbc2b769dcc2931221ba3422142f3182c8'}
-  - {seq: 6, filename: KR6a0023_006.yaml, hash: 'sha256:cff15a5f9e9beedb9132c6976fd10014145ce02a758251e6a30ca61dd9aa362a'}
+  - {seq: 1, filename: KR6a0023_001.yaml, hash: 'sha256:392f0783018b154556df2917d42da813b0b32203468dcf42793366b4b805c944'}
+  - {seq: 2, filename: KR6a0023_002.yaml, hash: 'sha256:a08dac88b353459c5731b91fa9784b999ab52679a6e045e26618d39367694ae8'}
+  - {seq: 3, filename: KR6a0023_003.yaml, hash: 'sha256:76209e1912c645adf6b188d79b16738bcf2da3006f6fd04b6f600f0218cd7e7b'}
+  - {seq: 4, filename: KR6a0023_004.yaml, hash: 'sha256:23d5b71adb3c496eb7ac7c757d9adf9bf87568e5a7dc26446f400623241b959c'}
+  - {seq: 5, filename: KR6a0023_005.yaml, hash: 'sha256:5a9dfba570f195ca4ffd62c3be287f5f262285182958a350b4261ce3d61a0b68'}
+  - {seq: 6, filename: KR6a0023_006.yaml, hash: 'sha256:d758acf21c8da8ac4bfc8a1d37d097355277285a9f39ab02778ef6e6e03f6a3e'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6a0023_001.markers.yaml, hash: 'sha256:6ccae94471827ebdfb92f4b34b5cbcb3dcc95574af14116f720a6add12117349'}
-  - {seq: 2, role: markers, filename: assets/KR6a0023_002.markers.yaml, hash: 'sha256:5b68c6d65c578a8092264e8e3a4024368d3de73802d8ae6088b7d14802d4bf12'}
-  - {seq: 3, role: markers, filename: assets/KR6a0023_003.markers.yaml, hash: 'sha256:59417e64772aa8b9e5b78891e12b9167862a49ac1f116fbd57ac375129abada8'}
-  - {seq: 4, role: markers, filename: assets/KR6a0023_004.markers.yaml, hash: 'sha256:03d31ffc407f1d13674df39856ea9fb48d9475404c9f3fdbf9633ba136dfc1c3'}
-  - {seq: 5, role: markers, filename: assets/KR6a0023_005.markers.yaml, hash: 'sha256:14676e9b924676e2e489cdebbf508d648646fd727d47ae69893ffb41c3316c91'}
-  - {seq: 6, role: markers, filename: assets/KR6a0023_006.markers.yaml, hash: 'sha256:964fb9273eb3ce23183d4c052c1560c1b3d325c84301ce9d7570aef45e0f8f7e'}
+  - {seq: 0, role: markers, filename: assets/KR6a0023_000.markers.yaml, hash: 'sha256:2d804de9796bc2a711c4e038545c9648e7ca98b1265b515eb4f7804cd7561864'}
+  - {seq: 1, role: markers, filename: assets/KR6a0023_001.markers.yaml, hash: 'sha256:250e05acb2ed58d53cf8795e0d4cec1767e82480958d68f543eccd10d314792f'}
+  - {seq: 2, role: markers, filename: assets/KR6a0023_002.markers.yaml, hash: 'sha256:823951bf0f51a4873f5f43a612f17389f7264ec17bc59c68b52f418d03970666'}
+  - {seq: 3, role: markers, filename: assets/KR6a0023_003.markers.yaml, hash: 'sha256:2959344d4f5b36b53816b45c428c0faf213bffc3d2d7ee1b6eb3f1394453ab41'}
+  - {seq: 4, role: markers, filename: assets/KR6a0023_004.markers.yaml, hash: 'sha256:f3cc1ca2177ee11a95421ee26aa9a7d8449aa4573c50f1d2db5f4eaf67d2d6e8'}
+  - {seq: 5, role: markers, filename: assets/KR6a0023_005.markers.yaml, hash: 'sha256:1db767afe7bef1802af91cfccae7751f70a7d19ce764451c264ad248776cfcd1'}
+  - {seq: 6, role: markers, filename: assets/KR6a0023_006.markers.yaml, hash: 'sha256:57a61c7d50321cba80114b47e1b5b11dd439034263fc2912be0133376203e859'}
 table_of_contents:
 - ref:
     seq: 1
@@ -241,7 +242,4 @@ table_of_contents:
   label: 13 天地成品
   type: mulu
   level: 1
-hash: sha256:cc9739b058101fe9a35e0ed8d9f49f88761d47ac3b1b2c14a5b9536c484f31fb
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:c5fe9307ad759b54a843ffc9e3a9c1d19586847f45b2d003f2f0f2a0d1c553b9
